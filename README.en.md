@@ -4,6 +4,11 @@
 phone into a calm, full-screen vertical feed — like a short-video app, but with no account, no cloud,
 no algorithm and no internet permission.
 
+**Why I built it:** I had downloaded many useful clips onto my phone, then realized I was not actually
+watching most of them — they were sitting in storage, never opened. So I made something that makes me
+watch them: instead of hunting for a specific video I never make time for, Muntaqa surfaces my own
+videos one by one in a calm feed, so the useful clips I kept saving finally get watched.
+
 <p align="center">
   <img src="docs/screenshots/01-onboarding.png" width="200" alt="Onboarding" />
   <img src="docs/screenshots/02-home-feed.png" width="200" alt="Home feed" />
