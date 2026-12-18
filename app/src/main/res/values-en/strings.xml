@@ -1,0 +1,297 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App & navigation -->
+    <string name="app_name">Muntaqa</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_library">My Library</string>
+    <string name="nav_favorites">Favorites</string>
+    <string name="nav_settings">Settings</string>
+    <string name="back">Back</string>
+    <string name="close">Close</string>
+    <string name="cancel">Cancel</string>
+    <string name="undo">Undo</string>
+    <string name="loading">Loading…</string>
+    <string name="unknown">Unknown</string>
+    <string name="folder_other">Other folders</string>
+
+    <!-- Permission gate -->
+    <string name="permission_gate_title">Your videos, calm and private</string>
+    <string name="permission_gate_body">Muntaqa only asks to read the videos already on your phone so it can show them in a calm viewing experience. Nothing is uploaded to the internet.</string>
+    <string name="permission_gate_cta">Allow access to videos</string>
+    <string name="permission_gate_privacy">No video ever leaves your device.</string>
+    <string name="permission_denied_title">Video access is needed</string>
+    <string name="permission_denied_body">Turn on the Videos permission in app settings to see your library. No other permissions are requested.</string>
+    <string name="permission_try_again">Try again</string>
+    <string name="open_settings">Open settings</string>
+    <string name="partial_access_title">Only selected videos are available</string>
+    <string name="partial_access_body">You allowed access to some videos only. To see your full library, allow access to all videos.</string>
+    <string name="partial_access_cta">Allow all videos</string>
+    <string name="library_permission_title">Let us show your videos</string>
+    <string name="library_permission_body">Muntaqa needs permission to read videos on your device only. Nothing is uploaded to the internet.</string>
+
+    <!-- Feed modes -->
+    <string name="mode_chip_random">Random</string>
+    <string name="mode_chip_unwatched">Unwatched</string>
+    <string name="mode_chip_recent">Recent</string>
+    <string name="mode_random">Random</string>
+    <string name="mode_unwatched">Unwatched</string>
+    <string name="mode_recent">Recently watched</string>
+    <string name="mode_random_desc">A fresh mix that starts with what you have not watched, with no repeats until the cycle is complete.</string>
+    <string name="mode_unwatched_desc">Only videos you have not watched yet, in a fresh order.</string>
+    <string name="mode_recent_desc">Return to what you watched recently, newest first.</string>
+    <string name="feed_mode_title">Playback mode</string>
+    <string name="feed_mode_subtitle">Choose how you browse your library.</string>
+
+    <!-- Feed -->
+    <string name="speed_label">Speed</string>
+    <string name="volume_label">Volume</string>
+    <string name="mute">Mute</string>
+    <string name="unmute">Unmute</string>
+    <string name="play">Play</string>
+    <string name="pause">Pause</string>
+    <string name="replay">Replay</string>
+    <string name="feed_empty_library_title">Your library is empty</string>
+    <string name="feed_empty_library_body">Add some videos to your phone, then refresh the library to see them here.</string>
+    <string name="feed_empty_library_cta">Refresh library</string>
+    <string name="feed_all_excluded_title">All videos are excluded</string>
+    <string name="feed_all_excluded_body">Include some videos or folders from your library to see content here.</string>
+    <string name="feed_all_excluded_cta">Manage library</string>
+    <string name="feed_no_unwatched_title">No unwatched videos left</string>
+    <string name="feed_no_unwatched_body">You have seen everything available. Try Random mode or add new videos.</string>
+    <string name="feed_no_recent_title">No watch history yet</string>
+    <string name="feed_no_recent_body">Start watching a video, then come back here to pick up what you watched recently.</string>
+    <string name="feed_switch_random">Switch to Random</string>
+    <string name="feed_end_unwatched_title">End of unwatched videos</string>
+    <string name="feed_end_unwatched_body">You have seen every available unwatched video.</string>
+    <string name="feed_unavailable_title">Video unavailable</string>
+    <string name="feed_unavailable_body">This video may have been deleted or moved from your device.</string>
+    <string name="feed_direct_label">From your library</string>
+
+    <!-- Daily limit -->
+    <string name="limit_wall_title">Daily limit reached</string>
+    <string name="limit_wall_body">You watched %1$s of %2$s today. Take a break, come back tomorrow, or change your limit in Settings.</string>
+    <string name="limit_wall_hint">Well done on watching intentionally.</string>
+    <string name="limit_wall_change">Change limit</string>
+    <string name="limit_wall_library">Browse library</string>
+    <string name="limit_wall_back">Go back</string>
+    <string name="limit_sheet_title">Daily viewing limit</string>
+    <string name="limit_sheet_body">Choose how many videos you want to watch today. You can change this at any time.</string>
+    <string name="limit_sheet_note">The count resets automatically at midnight.</string>
+    <string name="limit_option_none">No limit</string>
+    <string name="limit_option_5">5</string>
+    <string name="limit_option_10">10</string>
+    <string name="limit_option_15">15</string>
+
+    <!-- Playback errors -->
+    <string name="error_playback_title">This video could not be played</string>
+    <string name="error_playback_body">The file may be corrupted, unsupported, moved, or deleted.</string>
+    <string name="error_retry">Try again</string>
+    <string name="error_next">Next</string>
+
+    <!-- Video actions -->
+    <string name="action_favorite">Favorite</string>
+    <string name="action_save">Save for later</string>
+    <string name="action_save_short">Save</string>
+    <string name="action_saved">Saved</string>
+    <string name="action_watch">Watched</string>
+    <string name="action_watch_short">Watch</string>
+    <string name="action_watched_short">Watched</string>
+    <string name="action_more">More</string>
+    <string name="action_share">Share</string>
+    <string name="action_details">Details</string>
+    <string name="action_restart">Start from beginning</string>
+    <string name="action_exclude">Exclude from random playback</string>
+    <string name="action_include">Include in random playback</string>
+    <string name="action_favorite_added">Added to Favorites</string>
+    <string name="action_favorite_removed">Removed from Favorites</string>
+    <string name="action_saved_added">Saved for later</string>
+    <string name="action_saved_removed">Removed from Saved</string>
+    <string name="action_excluded_msg">Excluded from playback</string>
+    <string name="action_included_msg">Included in playback again</string>
+    <string name="action_watched_msg">Marked as watched</string>
+    <string name="action_unwatched_msg">Marked as unwatched</string>
+    <string name="action_share_error">No app can share this video</string>
+    <string name="action_folder_excluded">This video is excluded because its folder is excluded</string>
+    <string name="action_manage_folders">Manage folders</string>
+
+    <!-- Details -->
+    <string name="detail_name">Name</string>
+    <string name="detail_folder">Folder</string>
+    <string name="detail_duration">Duration</string>
+    <string name="detail_resolution">Resolution</string>
+    <string name="detail_size">Size</string>
+    <string name="detail_added">Added to device</string>
+    <string name="detail_format">Format</string>
+    <string name="detail_status">Status</string>
+    <string name="detail_progress">Saved position</string>
+    <string name="status_watched">Watched</string>
+    <string name="status_unwatched">Unwatched</string>
+    <string name="status_in_progress">In progress</string>
+    <string name="status_favorite">Favorite</string>
+    <string name="status_saved">Saved for later</string>
+    <string name="status_excluded">Excluded</string>
+    <string name="status_folder_excluded">Folder excluded</string>
+
+    <!-- Library & favorites -->
+    <string name="library_title">My Library</string>
+    <string name="library_subtitle">Library: %1$s • Unwatched: %2$s</string>
+    <string name="favorites_title">Favorites</string>
+    <string name="favorites_subtitle">Favorites: %1$s</string>
+    <string name="search_videos">Search videos by name…</string>
+    <string name="search_favorites">Search favorites…</string>
+    <string name="clear_search">Clear search</string>
+    <string name="filter_all">All</string>
+    <string name="filter_unwatched">Unwatched</string>
+    <string name="filter_watched">Watched</string>
+    <string name="filter_saved">Saved</string>
+    <string name="filter_excluded">Excluded</string>
+    <string name="sort_label">Sort</string>
+    <string name="sort_date_newest">Recently added</string>
+    <string name="sort_date_oldest">Oldest added</string>
+    <string name="sort_duration_longest">Longest first</string>
+    <string name="sort_duration_shortest">Shortest first</string>
+    <string name="sort_name_asc">Name (A–Z)</string>
+    <string name="sort_name_desc">Name (Z–A)</string>
+    <string name="view_grid">Grid view</string>
+    <string name="view_list">List view</string>
+    <string name="results_label">Results: %1$s</string>
+    <string name="library_manage">Folders &amp; exclusions</string>
+    <string name="library_refresh">Refresh library</string>
+    <string name="library_empty_title">No videos yet</string>
+    <string name="library_empty_body">Record a clip or copy videos to your phone, then refresh.</string>
+    <string name="library_empty_cta">Refresh library</string>
+    <string name="library_no_results_title">No results</string>
+    <string name="library_no_results_body">Try changing your search or filter.</string>
+    <string name="library_no_results_cta">Clear search and filter</string>
+    <string name="badge_excluded">Excluded</string>
+    <string name="badge_folder_excluded">Folder excluded</string>
+    <string name="favorites_empty_title">No favorites yet</string>
+    <string name="favorites_empty_body">Tap the heart on any video you like to find it again easily.</string>
+    <string name="favorites_empty_cta">Browse library</string>
+    <string name="favorites_no_results_title">No favorites found</string>
+    <string name="favorites_no_results_body">Try another search term.</string>
+    <string name="favorites_no_results_cta">Clear search</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="section_appearance">Appearance</string>
+    <string name="settings_language">Language</string>
+    <string name="language_arabic">العربية</string>
+    <string name="language_english">English</string>
+    <string name="settings_theme">Theme</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="section_playback">Playback</string>
+    <string name="settings_default_mode">Default playback mode</string>
+    <string name="settings_default_mode_desc">How videos are picked on Home.</string>
+    <string name="settings_default_speed">Playback speed</string>
+    <string name="settings_default_speed_desc">Applied to every video.</string>
+    <string name="settings_sound">Sound</string>
+    <string name="settings_start_muted">Start muted</string>
+    <string name="settings_start_muted_desc">Start videos silently. You can raise the volume at any time.</string>
+    <string name="section_session">Daily session</string>
+    <string name="settings_daily_limit">Daily viewing limit</string>
+    <string name="settings_daily_limit_desc">An optional number of videos per day, to keep viewing intentional.</string>
+    <string name="settings_daily_summary_limited">Watched %1$s of %2$s today</string>
+    <string name="settings_daily_summary_unlimited">Watched %1$s today</string>
+    <string name="settings_daily_remaining">%1$s left today</string>
+    <string name="settings_daily_done">Daily limit complete. Well done!</string>
+    <string name="settings_daily_resets">The count resets automatically at midnight.</string>
+    <string name="section_library">Library</string>
+    <string name="settings_refresh_library">Refresh video library</string>
+    <string name="settings_refresh_library_desc">Look for new or changed videos.</string>
+    <string name="settings_manage_folders">Folders &amp; exclusions</string>
+    <string name="settings_manage_folders_desc">Choose which folders appear in playback.</string>
+    <string name="section_data">Data &amp; privacy</string>
+    <string name="settings_reset_history">Reset watch history</string>
+    <string name="settings_reset_history_desc">Clears watched marks, saved positions, and today\'s count.</string>
+    <string name="settings_clear_cache">Clear thumbnail cache</string>
+    <string name="settings_clear_cache_desc">Deletes temporary thumbnails only. Your videos are untouched.</string>
+    <string name="section_about">About</string>
+    <string name="settings_about">About Muntaqa</string>
+    <string name="settings_about_desc">Version, information, and privacy.</string>
+    <string name="settings_privacy_note">Your videos stay on your device. No account, no ads, no tracking, and no internet connection.</string>
+    <string name="settings_version_footer">Muntaqa • Version %1$s</string>
+    <string name="dialog_reset_title">Reset watch history?</string>
+    <string name="dialog_reset_body">All videos will be marked unwatched, and saved positions and today\'s count will be cleared. No videos or favorites will be deleted.</string>
+    <string name="dialog_reset_confirm">Reset</string>
+    <string name="history_reset_done">Watch history reset</string>
+    <string name="cache_empty">There is no cached data to clear</string>
+    <string name="cache_cleared_size">Thumbnail cache cleared (%1$s)</string>
+    <string name="refresh_no_access">Allow video access first</string>
+    <string name="refresh_failed">Could not refresh the library</string>
+    <string name="choice_dialog_default_mode_title">Default playback mode</string>
+
+    <!-- Manage library -->
+    <string name="manage_title">Folders &amp; exclusions</string>
+    <string name="manage_folders_title">Folders</string>
+    <string name="manage_folders_summary">Included folders: %1$s of %2$s</string>
+    <string name="manage_include_all">Include all</string>
+    <string name="manage_folders_empty">Folders will appear here after video access is allowed.</string>
+    <string name="manage_folders_hint">Turn off any folder to exclude all of its videos from playback. They remain visible in your library.</string>
+    <string name="manage_access_title">Video access</string>
+    <string name="manage_access_full">Allowed — all videos are available</string>
+    <string name="manage_access_partial">Allowed — selected videos only</string>
+    <string name="manage_access_none">Not allowed</string>
+    <string name="manage_access_allow_all">Allow all videos</string>
+    <string name="manage_access_grant">Allow access</string>
+    <string name="manage_individual_title">Excluding single videos</string>
+    <string name="manage_individual_body">To exclude one video, open More on it from Home or My Library, then choose “Exclude from random playback”.</string>
+
+    <!-- About -->
+    <string name="about_title">About</string>
+    <string name="about_version_line">Muntaqa • Version %1$s</string>
+    <string name="about_tagline">Your personal short-video library.</string>
+    <string name="about_body">Muntaqa turns the educational, religious, motivational, and informative videos already on your phone into a calm, distraction-free viewing experience — so you can rediscover what you have and actually benefit from it.</string>
+    <string name="about_point_private_title">Completely private</string>
+    <string name="about_point_private_body">Every video stays on your device. No account, no cloud, no ads, no tracking.</string>
+    <string name="about_point_offline_title">Works offline</string>
+    <string name="about_point_offline_body">The app needs no connection and requests no permissions beyond video access.</string>
+    <string name="about_point_originals_title">Your files, untouched</string>
+    <string name="about_point_originals_body">We never edit, move, or delete your videos. The library is simply a polished view of what you own.</string>
+    <string name="about_point_intentional_title">Intentional viewing</string>
+    <string name="about_point_intentional_body">A smart random mode, an optional daily limit, and an experience free from addictive mechanics.</string>
+    <string name="about_tech">Built with Jetpack Compose, Media3, and Room.</string>
+    <string name="about_footer">Designed to run smoothly on mid-range devices.</string>
+
+    <!-- Accessibility -->
+    <string name="cd_volume_slider">Volume level</string>
+    <string name="cd_play_pause">Play or pause video</string>
+    <string name="cd_seek_bar">Seek bar</string>
+    <string name="cd_seek_backward">Rewind 10 seconds</string>
+    <string name="cd_seek_forward">Forward 10 seconds</string>
+    <string name="seek_step_short">10s</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_mode_selector">Choose playback mode</string>
+    <string name="cd_speed_selector">Choose playback speed</string>
+    <string name="cd_more_actions">More actions</string>
+    <string name="cd_unfavorite">Remove from favorites</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_sort">Sort videos</string>
+    <string name="cd_toggle_view">Toggle view</string>
+    <string name="cd_refresh_library">Refresh library</string>
+    <string name="cd_manage_folders">Manage folders</string>
+    <string name="cd_favorite_toggle">Toggle favorite</string>
+    <string name="cd_save_toggle">Toggle save for later</string>
+    <string name="cd_watch_toggle">Toggle watched</string>
+    <string name="cd_share">Share video</string>
+    <string name="cd_details">Show details</string>
+    <string name="cd_restart">Start from beginning</string>
+    <string name="cd_exclude_toggle">Toggle exclusion from playback</string>
+    <string name="cd_folder_switch">Include or exclude folder</string>
+    <string name="cd_play_video">Play video</string>
+
+    <plurals name="video_count">
+        <item quantity="one">%d video</item>
+        <item quantity="other">%d videos</item>
+    </plurals>
+    <plurals name="refresh_done">
+        <item quantity="one">Library updated — %d video</item>
+        <item quantity="other">Library updated — %d videos</item>
+    </plurals>
+    <plurals name="refresh_partial">
+        <item quantity="one">Available videos updated — %d video</item>
+        <item quantity="other">Available videos updated — %d videos</item>
+    </plurals>
+</resources>

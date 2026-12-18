@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        Single app theme. The platform splash screen (Android 12+) reads the
+        windowSplashScreen* attributes directly, so no compat library is needed;
+        on Android 10/11 the ink window background is shown briefly at launch.
+    -->
+    <style name="Theme.Muntaqa" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/brand_ink</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:colorAccent">@color/brand_gold</item>
+        <item name="android:windowSplashScreenBackground">@color/brand_ink</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+    </style>
+
+    <!-- Kept as an alias for the manifest / launcher references. -->
+    <style name="Theme.Muntaqa.Splash" parent="Theme.Muntaqa" />
+</resources>

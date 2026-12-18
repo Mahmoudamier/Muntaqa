@@ -1,0 +1,309 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App & navigation -->
+    <string name="app_name">مُنتقى</string>
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_library">مكتبتي</string>
+    <string name="nav_favorites">المفضلة</string>
+    <string name="nav_settings">الإعدادات</string>
+    <string name="back">رجوع</string>
+    <string name="close">إغلاق</string>
+    <string name="cancel">إلغاء</string>
+    <string name="undo">تراجع</string>
+    <string name="loading">جارٍ التحميل…</string>
+    <string name="unknown">غير معروف</string>
+    <string name="folder_other">مجلدات أخرى</string>
+
+    <!-- Permission gate -->
+    <string name="permission_gate_title">فيديوهاتك، بهدوء وخصوصية</string>
+    <string name="permission_gate_body">يمنح مُنتقى إذن الوصول إلى الفيديوهات الموجودة على جهازك فقط، ليعرضها لك في تجربة مشاهدة هادئة. لا يُرفع أي فيديو إلى الإنترنت.</string>
+    <string name="permission_gate_cta">السماح بالوصول إلى الفيديوهات</string>
+    <string name="permission_gate_privacy">لا يغادر أي فيديو جهازك.</string>
+    <string name="permission_denied_title">نحتاج إذن الوصول إلى الفيديوهات</string>
+    <string name="permission_denied_body">فعّل إذن «الفيديوهات» من إعدادات التطبيق لعرض مكتبتك. لا نطلب أي أذونات أخرى.</string>
+    <string name="permission_try_again">حاول مجدداً</string>
+    <string name="open_settings">فتح الإعدادات</string>
+    <string name="partial_access_title">الوصول إلى فيديوهات محددة فقط</string>
+    <string name="partial_access_body">سمحت ببعض الفيديوهات فقط. للوصول إلى مكتبتك كاملة، اسمح بعرض جميع الفيديوهات.</string>
+    <string name="partial_access_cta">السماح بجميع الفيديوهات</string>
+    <string name="library_permission_title">دعنا نعرض فيديوهاتك</string>
+    <string name="library_permission_body">نحتاج إذن الوصول إلى الفيديوهات على جهازك فقط. لا شيء يُرفع إلى الإنترنت.</string>
+
+    <!-- Feed modes -->
+    <string name="mode_chip_random">عشوائي</string>
+    <string name="mode_chip_unwatched">غير مشاهد</string>
+    <string name="mode_chip_recent">الأخيرة</string>
+    <string name="mode_random">عشوائي</string>
+    <string name="mode_unwatched">غير مشاهد</string>
+    <string name="mode_recent">شوهد مؤخراً</string>
+    <string name="mode_random_desc">مزيج متجدد يبدأ بما لم تشاهده بعد، دون تكرار حتى تكتمل الدورة.</string>
+    <string name="mode_unwatched_desc">فيديوهات لم تشاهدها فقط، بترتيب متجدد.</string>
+    <string name="mode_recent_desc">عُد إلى ما شاهدته مؤخراً، من الأحدث إلى الأقدم.</string>
+    <string name="feed_mode_title">طريقة العرض</string>
+    <string name="feed_mode_subtitle">اختر كيف تتصفح مكتبتك.</string>
+
+    <!-- Feed -->
+    <string name="speed_label">السرعة</string>
+    <string name="volume_label">الصوت</string>
+    <string name="mute">كتم الصوت</string>
+    <string name="unmute">تشغيل الصوت</string>
+    <string name="play">تشغيل</string>
+    <string name="pause">إيقاف مؤقت</string>
+    <string name="replay">إعادة</string>
+    <string name="feed_empty_library_title">مكتبتك فارغة</string>
+    <string name="feed_empty_library_body">أضف بعض الفيديوهات إلى هاتفك ثم حدّث المكتبة لتظهر هنا.</string>
+    <string name="feed_empty_library_cta">تحديث المكتبة</string>
+    <string name="feed_all_excluded_title">كل الفيديوهات مستبعدة</string>
+    <string name="feed_all_excluded_body">أعد تضمين بعض الفيديوهات أو المجلدات من مكتبتك ليظهر المحتوى هنا.</string>
+    <string name="feed_all_excluded_cta">إدارة المكتبة</string>
+    <string name="feed_no_unwatched_title">لا توجد فيديوهات غير مشاهدة</string>
+    <string name="feed_no_unwatched_body">شاهدت كل شيء متاح. جرّب الوضع العشوائي أو أضف فيديوهات جديدة.</string>
+    <string name="feed_no_recent_title">لا يوجد سجل مشاهدة بعد</string>
+    <string name="feed_no_recent_body">ابدأ بمشاهدة فيديو، ثم عُد إلى هنا لاستئناف ما شاهدته مؤخراً.</string>
+    <string name="feed_switch_random">التبديل إلى العشوائي</string>
+    <string name="feed_end_unwatched_title">وصلت إلى نهاية غير المشاهد</string>
+    <string name="feed_end_unwatched_body">شاهدت كل الفيديوهات غير المشاهدة المتاحة.</string>
+    <string name="feed_unavailable_title">الفيديو غير متاح</string>
+    <string name="feed_unavailable_body">قد يكون الفيديو قد حُذف أو نُقل من جهازك.</string>
+    <string name="feed_direct_label">من مكتبتك</string>
+
+    <!-- Daily limit -->
+    <string name="limit_wall_title">وصلت إلى حدك اليومي</string>
+    <string name="limit_wall_body">شاهدت %1$s من %2$s اليوم. خذ استراحة، أو عُد غداً، أو غيّر الحد من الإعدادات.</string>
+    <string name="limit_wall_hint">أحسنت على مشاهدة مقصودة.</string>
+    <string name="limit_wall_change">تغيير الحد</string>
+    <string name="limit_wall_library">تصفح المكتبة</string>
+    <string name="limit_wall_back">رجوع</string>
+    <string name="limit_sheet_title">حد المشاهدة اليومي</string>
+    <string name="limit_sheet_body">اختر عدد الفيديوهات التي تريد مشاهدتها اليوم. يمكنك تغييره في أي وقت.</string>
+    <string name="limit_sheet_note">يُعاد العد تلقائياً عند منتصف الليل.</string>
+    <string name="limit_option_none">بلا حد</string>
+    <string name="limit_option_5">5</string>
+    <string name="limit_option_10">10</string>
+    <string name="limit_option_15">15</string>
+
+    <!-- Playback errors -->
+    <string name="error_playback_title">تعذّر تشغيل هذا الفيديو</string>
+    <string name="error_playback_body">قد يكون الملف تالفاً أو غير مدعوم أو تم نقله أو حذفه.</string>
+    <string name="error_retry">إعادة المحاولة</string>
+    <string name="error_next">التالي</string>
+
+    <!-- Video actions -->
+    <string name="action_favorite">المفضلة</string>
+    <string name="action_save">حفظ لاحقاً</string>
+    <string name="action_save_short">حفظ</string>
+    <string name="action_saved">محفوظ</string>
+    <string name="action_watch">مشاهدة</string>
+    <string name="action_watch_short">مشاهدة</string>
+    <string name="action_watched_short">مشاهد</string>
+    <string name="action_more">المزيد</string>
+    <string name="action_share">مشاركة</string>
+    <string name="action_details">التفاصيل</string>
+    <string name="action_restart">البدء من البداية</string>
+    <string name="action_exclude">استبعاد من التشغيل العشوائي</string>
+    <string name="action_include">تضمين في التشغيل العشوائي</string>
+    <string name="action_favorite_added">أُضيف إلى المفضلة</string>
+    <string name="action_favorite_removed">أُزيل من المفضلة</string>
+    <string name="action_saved_added">حُفظ لوقت لاحق</string>
+    <string name="action_saved_removed">أُزيل من المحفوظات</string>
+    <string name="action_excluded_msg">استُبعد من التشغيل العشوائي</string>
+    <string name="action_included_msg">أُعيد إلى التشغيل العشوائي</string>
+    <string name="action_watched_msg">تم تعليمه كمشاهد</string>
+    <string name="action_unwatched_msg">أُلغي تعليم المشاهدة</string>
+    <string name="action_share_error">لا يوجد تطبيق لمشاركة هذا الفيديو</string>
+    <string name="action_folder_excluded">هذا الفيديو مستبعد لأن مجلده مستبعد</string>
+    <string name="action_manage_folders">إدارة المجلدات</string>
+
+    <!-- Details -->
+    <string name="detail_name">الاسم</string>
+    <string name="detail_folder">المجلد</string>
+    <string name="detail_duration">المدة</string>
+    <string name="detail_resolution">الدقة</string>
+    <string name="detail_size">الحجم</string>
+    <string name="detail_added">أُضيف إلى الجهاز</string>
+    <string name="detail_format">الصيغة</string>
+    <string name="detail_status">الحالة</string>
+    <string name="detail_progress">موضع التوقف</string>
+    <string name="status_watched">مشاهد</string>
+    <string name="status_unwatched">غير مشاهد</string>
+    <string name="status_in_progress">قيد المشاهدة</string>
+    <string name="status_favorite">مفضّل</string>
+    <string name="status_saved">محفوظ لاحقاً</string>
+    <string name="status_excluded">مستبعد</string>
+    <string name="status_folder_excluded">المجلد مستبعد</string>
+
+    <!-- Library & favorites -->
+    <string name="library_title">مكتبتي</string>
+    <string name="library_subtitle">المكتبة: %1$s • غير مشاهد: %2$s</string>
+    <string name="favorites_title">المفضلة</string>
+    <string name="favorites_subtitle">المفضلة: %1$s</string>
+    <string name="search_videos">ابحث باسم الفيديو…</string>
+    <string name="search_favorites">ابحث في المفضلة…</string>
+    <string name="clear_search">مسح البحث</string>
+    <string name="filter_all">الكل</string>
+    <string name="filter_unwatched">غير مشاهد</string>
+    <string name="filter_watched">مشاهد</string>
+    <string name="filter_saved">محفوظ</string>
+    <string name="filter_excluded">مستبعد</string>
+    <string name="sort_label">الترتيب</string>
+    <string name="sort_date_newest">الأحدث إضافة</string>
+    <string name="sort_date_oldest">الأقدم إضافة</string>
+    <string name="sort_duration_longest">الأطول مدة</string>
+    <string name="sort_duration_shortest">الأقصر مدة</string>
+    <string name="sort_name_asc">الاسم (أ–ي)</string>
+    <string name="sort_name_desc">الاسم (ي–أ)</string>
+    <string name="view_grid">عرض شبكي</string>
+    <string name="view_list">عرض قائمة</string>
+    <string name="results_label">النتائج: %1$s</string>
+    <string name="library_manage">المجلدات والاستبعادات</string>
+    <string name="library_refresh">تحديث المكتبة</string>
+    <string name="library_empty_title">لا توجد فيديوهات بعد</string>
+    <string name="library_empty_body">صوّر مقطعاً أو انسخ فيديوهات إلى هاتفك، ثم اضغط تحديث.</string>
+    <string name="library_empty_cta">تحديث المكتبة</string>
+    <string name="library_no_results_title">لا توجد نتائج</string>
+    <string name="library_no_results_body">جرّب تعديل البحث أو الفلتر الحالي.</string>
+    <string name="library_no_results_cta">مسح البحث والفلتر</string>
+    <string name="badge_excluded">مستبعد</string>
+    <string name="badge_folder_excluded">المجلد مستبعد</string>
+    <string name="favorites_empty_title">لا مفضلة بعد</string>
+    <string name="favorites_empty_body">اضغط القلب على أي فيديو يعجبك لتعود إليه بسهولة.</string>
+    <string name="favorites_empty_cta">تصفح المكتبة</string>
+    <string name="favorites_no_results_title">لا نتائج في المفضلة</string>
+    <string name="favorites_no_results_body">جرّب كلمة بحث أخرى.</string>
+    <string name="favorites_no_results_cta">مسح البحث</string>
+
+    <!-- Settings -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="section_appearance">المظهر</string>
+    <string name="settings_language">اللغة</string>
+    <string name="language_arabic">العربية</string>
+    <string name="language_english">English</string>
+    <string name="settings_theme">السمة</string>
+    <string name="theme_system">النظام</string>
+    <string name="theme_light">فاتح</string>
+    <string name="theme_dark">داكن</string>
+    <string name="section_playback">التشغيل</string>
+    <string name="settings_default_mode">وضع التشغيل الافتراضي</string>
+    <string name="settings_default_mode_desc">طريقة اختيار الفيديوهات في الرئيسية.</string>
+    <string name="settings_default_speed">سرعة التشغيل</string>
+    <string name="settings_default_speed_desc">تُطبَّق على جميع الفيديوهات.</string>
+    <string name="settings_sound">الصوت</string>
+    <string name="settings_start_muted">البدء بصوت مكتوم</string>
+    <string name="settings_start_muted_desc">ابدأ الفيديوهات صامتة، ويمكنك رفع الصوت في أي وقت.</string>
+    <string name="section_session">الجلسة اليومية</string>
+    <string name="settings_daily_limit">حد المشاهدة اليومي</string>
+    <string name="settings_daily_limit_desc">عدد اختياري من الفيديوهات يومياً، لتبقى المشاهدة مقصودة.</string>
+    <string name="settings_daily_summary_limited">شاهدت %1$s من %2$s اليوم</string>
+    <string name="settings_daily_summary_unlimited">شاهدت %1$s اليوم</string>
+    <string name="settings_daily_remaining">يتبقى لك اليوم: %1$s</string>
+    <string name="settings_daily_done">أكملت حدك اليومي. أحسنت!</string>
+    <string name="settings_daily_resets">يُعاد العد تلقائياً عند منتصف الليل.</string>
+    <string name="section_library">المكتبة</string>
+    <string name="settings_refresh_library">تحديث مكتبة الفيديوهات</string>
+    <string name="settings_refresh_library_desc">ابحث عن الفيديوهات الجديدة أو المعدلة.</string>
+    <string name="settings_manage_folders">المجلدات والاستبعادات</string>
+    <string name="settings_manage_folders_desc">اختر المجلدات التي تظهر في التشغيل.</string>
+    <string name="section_data">البيانات والخصوصية</string>
+    <string name="settings_reset_history">إعادة ضبط سجل المشاهدة</string>
+    <string name="settings_reset_history_desc">يلغي تعليم المشاهدة ومواضع التوقف والعد اليومي.</string>
+    <string name="settings_clear_cache">مسح ذاكرة الصور المصغرة</string>
+    <string name="settings_clear_cache_desc">يحذف الصور المخزنة مؤقتاً فقط، ولا يمس فيديوهاتك.</string>
+    <string name="section_about">حول التطبيق</string>
+    <string name="settings_about">حول مُنتقى</string>
+    <string name="settings_about_desc">الإصدار والمعلومات والخصوصية.</string>
+    <string name="settings_privacy_note">فيديوهاتك تبقى على جهازك. بلا حساب، بلا إعلانات، بلا تتبع، وبلا اتصال بالإنترنت.</string>
+    <string name="settings_version_footer">مُنتقى • الإصدار %1$s</string>
+    <string name="dialog_reset_title">إعادة ضبط سجل المشاهدة؟</string>
+    <string name="dialog_reset_body">سيتم إلغاء تعليم جميع الفيديوهات كمشاهدة، ومسح مواضع التوقف والعد اليومي. لن تُحذف أي فيديوهات أو مفضلات.</string>
+    <string name="dialog_reset_confirm">إعادة الضبط</string>
+    <string name="history_reset_done">تمت إعادة ضبط سجل المشاهدة</string>
+    <string name="cache_empty">لا توجد ملفات مؤقتة لمسحها</string>
+    <string name="cache_cleared_size">تم مسح ذاكرة الصور المصغرة (%1$s)</string>
+    <string name="refresh_no_access">امنح إذن الفيديوهات أولاً</string>
+    <string name="refresh_failed">تعذّر تحديث المكتبة</string>
+    <string name="choice_dialog_default_mode_title">وضع التشغيل الافتراضي</string>
+
+    <!-- Manage library -->
+    <string name="manage_title">المجلدات والاستبعادات</string>
+    <string name="manage_folders_title">المجلدات</string>
+    <string name="manage_folders_summary">المجلدات المُضمّنة: %1$s من %2$s</string>
+    <string name="manage_include_all">تضمين الكل</string>
+    <string name="manage_folders_empty">ستظهر المجلدات هنا بعد السماح بالوصول إلى الفيديوهات.</string>
+    <string name="manage_folders_hint">أوقف أي مجلد لاستبعاد جميع فيديوهاته من التشغيل. تبقى الفيديوهات ظاهرة في المكتبة.</string>
+    <string name="manage_access_title">الوصول إلى الفيديوهات</string>
+    <string name="manage_access_full">مسموح — جميع الفيديوهات متاحة</string>
+    <string name="manage_access_partial">مسموح — الفيديوهات المحددة فقط</string>
+    <string name="manage_access_none">غير مسموح</string>
+    <string name="manage_access_allow_all">السماح بجميع الفيديوهات</string>
+    <string name="manage_access_grant">السماح بالوصول</string>
+    <string name="manage_individual_title">الاستبعاد الفردي</string>
+    <string name="manage_individual_body">لاستبعاد فيديو واحد، افتح قائمة «المزيد» عليه في الرئيسية أو المكتبة، ثم اختر «استبعاد من التشغيل العشوائي».</string>
+
+    <!-- About -->
+    <string name="about_title">حول التطبيق</string>
+    <string name="about_version_line">Muntaqa • الإصدار %1$s</string>
+    <string name="about_tagline">مكتبتك الشخصية من الفيديوهات القصيرة.</string>
+    <string name="about_body">يحوّل مُنتقى الفيديوهات التعليمية والدينية والتحفيزية والمعرفية الموجودة على هاتفك إلى تجربة مشاهدة هادئة بلا تشتيت — لتعيد اكتشاف ما لديك وتستفيد منه فعلاً.</string>
+    <string name="about_point_private_title">خصوصية كاملة</string>
+    <string name="about_point_private_body">تبقى جميع الفيديوهات على جهازك. لا حساب، ولا سحابة، ولا إعلانات، ولا تتبع.</string>
+    <string name="about_point_offline_title">يعمل دون إنترنت</string>
+    <string name="about_point_offline_body">لا يحتاج التطبيق إلى اتصال، ولا يطلب أي أذونات غير الوصول إلى الفيديوهات.</string>
+    <string name="about_point_originals_title">ملفاتك كما هي</string>
+    <string name="about_point_originals_body">لا نعدّل الفيديوهات أو ننقلها أو نحذفها. المكتبة مجرد عرض أنيق لما لديك.</string>
+    <string name="about_point_intentional_title">مشاهدة مقصودة</string>
+    <string name="about_point_intentional_body">وضع عشوائي ذكي، وحد يومي اختياري، وتجربة خالية من الإدمان الرقمي.</string>
+    <string name="about_tech">مبني بـ Jetpack Compose وMedia3 وRoom.</string>
+    <string name="about_footer">صُمّم ليعمل بسلاسة على الأجهزة متوسطة الفئة.</string>
+
+    <!-- Accessibility -->
+    <string name="cd_volume_slider">مستوى الصوت</string>
+    <string name="cd_play_pause">تشغيل أو إيقاف الفيديو</string>
+    <string name="cd_seek_bar">شريط التقدم</string>
+    <string name="cd_seek_backward">إرجاع 10 ثوانٍ</string>
+    <string name="cd_seek_forward">تقديم 10 ثوانٍ</string>
+    <string name="seek_step_short">10 ث</string>
+    <string name="cd_back">رجوع</string>
+    <string name="cd_mode_selector">اختيار طريقة العرض</string>
+    <string name="cd_speed_selector">اختيار سرعة التشغيل</string>
+    <string name="cd_more_actions">المزيد من الإجراءات</string>
+    <string name="cd_unfavorite">إزالة من المفضلة</string>
+    <string name="cd_clear_search">مسح البحث</string>
+    <string name="cd_sort">ترتيب الفيديوهات</string>
+    <string name="cd_toggle_view">تبديل طريقة العرض</string>
+    <string name="cd_refresh_library">تحديث المكتبة</string>
+    <string name="cd_manage_folders">إدارة المجلدات</string>
+    <string name="cd_favorite_toggle">تبديل المفضلة</string>
+    <string name="cd_save_toggle">تبديل الحفظ لوقت لاحق</string>
+    <string name="cd_watch_toggle">تبديل حالة المشاهدة</string>
+    <string name="cd_share">مشاركة الفيديو</string>
+    <string name="cd_details">عرض التفاصيل</string>
+    <string name="cd_restart">البدء من البداية</string>
+    <string name="cd_exclude_toggle">تبديل الاستبعاد من التشغيل</string>
+    <string name="cd_folder_switch">تضمين المجلد أو استبعاده</string>
+    <string name="cd_play_video">تشغيل الفيديو</string>
+
+    <plurals name="video_count">
+        <item quantity="zero">لا فيديوهات</item>
+        <item quantity="one">فيديو واحد</item>
+        <item quantity="two">فيديوهان</item>
+        <item quantity="few">%d فيديوهات</item>
+        <item quantity="many">%d فيديو</item>
+        <item quantity="other">%d فيديو</item>
+    </plurals>
+    <plurals name="refresh_done">
+        <item quantity="zero">تم تحديث المكتبة</item>
+        <item quantity="one">تم تحديث المكتبة — فيديو واحد</item>
+        <item quantity="two">تم تحديث المكتبة — فيديوهان</item>
+        <item quantity="few">تم تحديث المكتبة — %d فيديوهات</item>
+        <item quantity="many">تم تحديث المكتبة — %d فيديو</item>
+        <item quantity="other">تم تحديث المكتبة — %d فيديو</item>
+    </plurals>
+    <plurals name="refresh_partial">
+        <item quantity="zero">تم تحديث الفيديوهات المتاحة</item>
+        <item quantity="one">تم تحديث الفيديوهات المتاحة — فيديو واحد</item>
+        <item quantity="two">تم تحديث الفيديوهات المتاحة — فيديوهان</item>
+        <item quantity="few">تم تحديث الفيديوهات المتاحة — %d فيديوهات</item>
+        <item quantity="many">تم تحديث الفيديوهات المتاحة — %d فيديو</item>
+        <item quantity="other">تم تحديث الفيديوهات المتاحة — %d فيديو</item>
+    </plurals>
+</resources>

@@ -1,0 +1,42 @@
+# Android / Gradle
+.gradle/
+.kotlin/
+**/build/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.iml
+
+# IDE / editor
+.idea/
+.vscode/
+*.ipr
+*.iws
+
+# Local configuration (machine-specific, never commit)
+local.properties
+
+# Signing - secrets, never commit
+keystore.properties
+keystore/
+*.jks
+*.keystore
+
+# Release build outputs (published via GitHub Releases, not committed)
+release/
+
+# AI tool workspace state
+.workbuddy-ai/
+
+# OS noise
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
